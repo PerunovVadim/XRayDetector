@@ -1,0 +1,50 @@
+{
+  "manifest": "artifacts\\manifest.csv",
+  "joint_boxes_csv": "artifacts\\joint_boxes_hybrid_all_normal.csv",
+  "crop_mode": "square",
+  "crop_translate_ratio": 0.18,
+  "anti_edge_strength": 0.0,
+  "consistency_strength": 0.1,
+  "epochs": 6,
+  "image_size": 160,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "device": "cpu",
+  "resume_from": "artifacts\\runs\\dual_branch_square_translate_v1\\best_model.pt",
+  "pretrained_features_from": "artifacts\\runs\\tight_boxes_classifier_smoke\\best_model.pt",
+  "checkpoint_metric": "balanced_accuracy",
+  "negative_weight": 1.25,
+  "hard_negative_csv": "artifacts\\hard_examples\\hybrid_all_normal_v1_hard_negatives_t05.csv",
+  "hard_negative_boost": 1.5,
+  "hard_positive_csv": "artifacts\\hard_examples\\hybrid_all_normal_v1_hard_positives_t05.csv",
+  "hard_positive_boost": 2.5,
+  "sampler_mode": "label_source",
+  "sample_weight_overrides_csv": null,
+  "checkpoint_loaded": true,
+  "pretrained_loaded": false,
+  "num_hard_negatives": 44,
+  "num_hard_positives": 24,
+  "num_sample_weight_overrides": 0,
+  "best_epoch": {
+    "epoch": 3,
+    "train_loss": 0.47287837002012467,
+    "val_loss": 0.31107858568429947,
+    "accuracy": 0.9,
+    "precision": 0.9032258064516129,
+    "recall": 0.9333333333333333,
+    "f1": 0.9180327868852459,
+    "specificity": 0.85,
+    "balanced_accuracy": 0.8916666666666666,
+    "confusion_matrix": [
+      [
+        17,
+        3
+      ],
+      [
+        2,
+        28
+      ]
+    ],
+    "roc_auc": 0.9616666666666667
+  }
+}

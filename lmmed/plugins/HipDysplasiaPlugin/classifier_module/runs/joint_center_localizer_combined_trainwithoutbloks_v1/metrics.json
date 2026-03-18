@@ -1,0 +1,22 @@
+{
+  "boxes_csv": "artifacts\\joint_boxes_combined_trainwithoutbloks_v1.csv",
+  "epochs": 6,
+  "image_size": 256,
+  "batch_size": 16,
+  "learning_rate": 0.0005,
+  "device": "cpu",
+  "resume_from": null,
+  "pretrained_features_from": "artifacts\\runs\\joint_localizer_hybrid_all_normal_v1\\best_model.pt",
+  "checkpoint_loaded": false,
+  "pretrained_loaded": true,
+  "best_epoch": {
+    "epoch": 6,
+    "train_loss": 0.00041651589922634335,
+    "val_loss": 0.00015940482707163837,
+    "val_center_error": 0.018502691398478217
+  },
+  "left_box_width_ratio": 0.380218368657675,
+  "left_box_height_ratio": 0.5476603119584056,
+  "right_box_width_ratio": 0.3838903170522708,
+  "right_box_height_ratio": 0.5519864750633982
+}
